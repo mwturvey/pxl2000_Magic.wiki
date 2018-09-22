@@ -1,3 +1,3 @@
 # About
-![](https://photos.app.goo.gl/FqL3oqpggHr93e4w8)
+![](https://drive.google.com/file/d/1U4am7WRwKOHyO0ri2VOJ1DlCxIT3kj_t/view?usp=sharing)
 The PXL2000 
